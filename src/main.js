@@ -743,8 +743,10 @@ function updateDeformation(progress) {
 
 async function createEarth() {
 
-  const response = await fetch('/countries.geojson');
-
+  const response = await fetch(
+  `${import.meta.env.BASE_URL}countries.geojson`
+  );  
+  
   if (!response.ok) {
     throw new Error('Erro ao carregar countries.geojson');
   }
