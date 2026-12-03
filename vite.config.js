@@ -1,8 +1,7 @@
-
 import { defineConfig } from 'vite';
 
-export default defineConfig({
-  base: '/vanishing-ball/',
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/vanishing-ball/' : '/',
 
   server: {
     host: '0.0.0.0',
@@ -10,4 +9,4 @@ export default defineConfig({
       'cobalt-ripeness-studied.ngrok-free.dev'
     ]
   }
-});
+}));
