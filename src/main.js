@@ -23,11 +23,11 @@ const TEST_DURATION_SECONDS = 15;
 // Todos os visitantes compartilham as mesmas datas.
 
 const MELT_START_DATE = new Date(
-  '2026-12-04T00:00:00-03:00'
+  '2027-01-01T00:00:00-03:00'
 ).getTime();
 
 const MELT_END_DATE = new Date(
-  '2026-12-05T00:00:00-03:00'
+  '2028-01-01T00:00:00-03:00'
 ).getTime();
 const MELT_DURATION = MELT_END_DATE - MELT_START_DATE;
 
